@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priyanshu Bhandari</title>
+    <link rel="icon" href="data:,">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="snow-canvas" aria-hidden="true"></canvas>
+<div class="scroll-progress" aria-hidden="true"></div>
+
+    <header>
+        <div class="container nav-container">
+            <a href="#" class="logo">Priyanshu Bhandari</a>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Tools</a>
+                <a href="#projects">Work</a>
+                <a href="#contact">Contact</a>
+                <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle Dark Mode" aria-pressed="false">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+            <span>PRIYANSHU BHANDARI</span>
+            <span>★</span>
+            <span>BSc IT @ MIT -- RISHIKESH </span>
+            <span>★</span>
+            <span>PYTHON · SQL · FRONTEND</span>
+            <span>★</span>
+            <span>MCA @ SRHU · DEHRADUN</span>
+            <span>★</span>
+            <span>PYTHON · SQL · FRONTEND</span>
+            <span>★</span>
+            <span>BSc IT @ MIT -- RISHIKESH</span>
+            <span>★</span>
+        </div>
+    </div>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <p class="eyebrow">ISSUE 01 · RISHIKESH / DEHRADUN</p>
+                <h1 class="crazy-title">
+                    <span class="word-a">Priyanshu</span>
+                    <span class="word-b">Bhandari</span>
+                </h1>
+                <p class="subtitle">MCA @ SRHU · Web &amp; Data</p>
+                <p class="desc">BSc IT (2025). Building small web layouts, Python scripts, and SQL/analytics notes from scratch.</p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn">See my work</a>
+                    <a href="#contact" class="btn btn-outline">Email</a>
+                    <button id="copy-email" type="button" class="btn btn-outline">Copy email</button>
+                </div>
+            </div>
+
+            <figure class="photo-frame tilt-card">
+                <img src="profile.png" alt="Priyanshu Bhandari">
+                <figcaption>FIG 1. — DESK / 2026</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section id="about" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">About</h2>
+            <p class="about-text">
+                I am pursuing my Master of Computer Applications (MCA) at Swami Rama Himalayan University (SRHU), Dehradun, after completing my BSc IT in 2025. My focus is on strengthening practical fundamentals in frontend web development, Python, SQL, and data analysis through hands-on builds.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-light reveal">
+        <div class="container">
+            <h2 class="section-title">Tools &amp; Languages</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">HTML</span>
+                <span class="skill-tag">CSS</span>
+                <span class="skill-tag">Tailwind CSS</span>
+                 <span class="skill-tag">JavaScript</span>
+                 <span class="skill-tag">Express.js</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Git / GitHub</span>
+                <span class="skill-tag">Excel</span>
+                <span class="skill-tag">Power BI</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+        <div class="container">
+            <h2 class="section-title">Practice &amp; Notes</h2>
+            <p class="section-subtitle">Pinned slips from recent experiments and coursework.</p>
+
+            <div class="projects-grid">
+                <div class="card tilt-card">
+                    <div>
+                        <span class="card-index">01</span>
+                        <h3>Interactive Form</h3>
+                        <p>Responsive form built with HTML, CSS, and JavaScript focusing on validation and input flow.</p>
+                    </div>
+                    <a href="#" class="card-link">Code &rarr;</a>
+                </div>
+
+                <div class="card tilt-card">
+                    <div>
+                        <span class="card-index">02</span>
+                        <h3>This Portfolio</h3>
+                        <p>Plain HTML, CSS variables with dark mode, and lightweight JS without heavy UI kits.</p>
+                    </div>
+                    <a href="#" class="card-link">Code &rarr;</a>
+                </div>
+
+                <div class="card tilt-card">
+                    <div>
+                        <span class="card-index">03</span>
+                        <h3>Sandbox / Notes</h3>
+                        <p>Dual-boot Linux notes, utility scripts, and upcoming data analytics practice sheets.</p>
+                    </div>
+                    <a href="#" class="card-link">WIP</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <aside class="sticky-board" aria-label="Active project notes">
+    <div class="sticky-note sticky-yellow">
+        <span class="sticky-pin">PIN 01</span>
+        <p><strong>AgroShield:</strong> 8,814 chilli leaf images cleaned across 6 classes; CNN + weather/soil model with Streamlit UI in progress.</p>
+    </div>
+    <div class="sticky-note sticky-peach">
+        <span class="sticky-pin">PIN 02</span>
+        <p><strong>This Portfolio:</strong> Custom retro-editorial build in vanilla HTML, CSS, and JS—preparing for GitHub Pages deploy.</p>
+    </div>
+    <div class="sticky-note sticky-mint">
+        <span class="sticky-pin">PIN 03</span>
+        <p><strong>Analytics Work:</strong> Netflix Power BI dashboard (Power Query M &amp; DAX) and Deloitte Forage simulation logged.</p>
+    </div>
+</aside>
+
+    <section id="contact" class="section bg-light reveal">
+        <div class="container contact-box tilt-card">
+            <h2 class="section-title">Contact</h2>
+            <p>Open to entry-level roles, internships, and practical project discussions.</p>
+            <div class="contact-links">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=bhandaripriyanshu414@gmail.com" target="_blank" rel="noopener" class="btn">Email</a>
+                <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-row">
+            <p>&copy; 2026 Priyanshu Bhandari</p>
+            
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
